@@ -7,7 +7,7 @@
 - 公開URL：https://sunnyleaf62-oss.github.io/milk-tanka/
 - 姉妹サイト：おむつ単価くらべ https://sunnyleaf62-oss.github.io/omutsu-tanka/ ／ mama-note https://sunnyleaf62-oss.github.io/mama-note/
 - 公開：GitHub Pages（main ブランチの / を公開）
-- 価格の更新：GitHub Actions「価格を毎日更新」。毎朝5:47（日本時間）と、products.json・fetch_prices.py・deals.json を変えたときに自動で動く
+- 価格の更新：GitHub Actions「価格を毎日更新」。1日3回（日本時間 0:17・5:47・11:53。GitHubの予約は数時間遅れることがあるため回数を増やした）と、products.json・fetch_prices.py・deals.json を変えたときに自動で動く
 
 ## アフィリエイト
 | モール | 仕組み | 値 |

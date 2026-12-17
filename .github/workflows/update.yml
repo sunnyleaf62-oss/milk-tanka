@@ -3,6 +3,8 @@ name: 価格を毎日更新
 on:
   schedule:
     - cron: "47 20 * * *"   # 毎日 日本時間 5:47
+    - cron: "17 15 * * *"   # 日本時間 0:17（予約が遅れても朝までに新しい価格になるように）
+    - cron: "53 2 * * *"    # 日本時間 11:53
   workflow_dispatch:         # 手動実行ボタン
   push:
     branches: [main]
