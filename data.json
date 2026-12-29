@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:10+09:00",
+  "updated": "2026-12-30T06:56+09:00",
   "sources": [
     "楽天市場",
     "Yahoo!ショッピング",
@@ -177,9 +177,9 @@
         }
       ],
       "stats": {
-        "fetched": 182,
-        "除外ワード": 21,
-        "条件の言葉なし": 15,
+        "fetched": 183,
+        "除外ワード": 23,
+        "条件の言葉なし": 14,
         "内容量が読めない": 2,
         "安すぎて除外": 0,
         "使えた件数": 48,
@@ -360,9 +360,9 @@
         }
       ],
       "stats": {
-        "fetched": 218,
+        "fetched": 219,
         "内容量が読めない": 19,
-        "条件の言葉なし": 11,
+        "条件の言葉なし": 12,
         "安すぎて除外": 4,
         "使えた件数": 106,
         "malls": {
@@ -497,15 +497,15 @@
           "mall": "Yahoo!",
           "shop": "通販できるみんなのお薬(みんなのお薬)",
           "item_name": "森永はぐくみ エコらくパック つめかえ用ミルク 800g (400g×2袋入)  (1個)",
-          "price": 2970,
+          "price": 2984,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 2970,
+          "total": 2984,
           "count": null,
           "ml": 6154,
-          "per100": 48.3,
+          "per100": 48.5,
           "point_rate": 1,
-          "per100_after_points": 47.8,
+          "per100_after_points": 48.0,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuhan-okusuri%2F1758943026-1-d.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/tsuhan-okusuri_1758943026-1-d"
         },
@@ -543,12 +543,12 @@
         }
       ],
       "stats": {
-        "fetched": 229,
-        "除外ワード": 40,
+        "fetched": 230,
+        "除外ワード": 41,
         "内容量が読めない": 15,
         "条件の言葉なし": 7,
         "安すぎて除外": 3,
-        "使えた件数": 122,
+        "使えた件数": 121,
         "malls": {
           "Amazon": 2,
           "Yahoo!": 7,
@@ -729,12 +729,12 @@
         }
       ],
       "stats": {
-        "fetched": 220,
+        "fetched": 221,
         "除外ワード": 51,
         "内容量が読めない": 8,
-        "条件の言葉なし": 27,
+        "条件の言葉なし": 28,
         "安すぎて除外": 11,
-        "使えた件数": 98,
+        "使えた件数": 97,
         "malls": {
           "楽天": 1,
           "Amazon": 1,
@@ -752,22 +752,6 @@
       "offers": [
         {
           "mall": "Yahoo!",
-          "shop": "爽快ドラッグ",
-          "item_name": "ビーンスタークすこやかM1 大缶 ケース販売 ( 800g×8缶入 )/ ビーンスターク すこやか",
-          "price": 23000,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 23000,
-          "count": null,
-          "ml": 49231,
-          "per100": 46.7,
-          "point_rate": 1,
-          "per100_after_points": 46.3,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987493000730.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4987493000730"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "NetBabyWorld(ネットベビー)",
           "item_name": "ビーンスタークすこやかM1 大缶 ケース販売 ( 800g×8缶入 )/ ビーンスターク すこやか",
           "price": 23000,
@@ -781,6 +765,22 @@
           "per100_after_points": 46.3,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F4987493000730.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_4987493000730"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "爽快ドラッグ",
+          "item_name": "ビーンスタークすこやかM1 大缶 ケース販売 ( 800g×8缶入 )/ ビーンスターク すこやか",
+          "price": 23000,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 23000,
+          "count": null,
+          "ml": 49231,
+          "per100": 46.7,
+          "point_rate": 1,
+          "per100_after_points": 46.3,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F4987493000730.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/soukai_4987493000730"
         },
         {
           "mall": "楽天",
@@ -912,8 +912,8 @@
         }
       ],
       "stats": {
-        "fetched": 119,
-        "除外ワード": 15,
+        "fetched": 117,
+        "除外ワード": 13,
         "内容量が読めない": 2,
         "条件の言葉なし": 2,
         "安すぎて除外": 0,
@@ -1094,9 +1094,9 @@
         }
       ],
       "stats": {
-        "fetched": 214,
+        "fetched": 210,
         "内容量が読めない": 12,
-        "条件の言葉なし": 25,
+        "条件の言葉なし": 21,
         "安すぎて除外": 30,
         "使えた件数": 59,
         "malls": {
@@ -1213,10 +1213,10 @@
           "mall": "楽天",
           "shop": "楽天24エクスプレス",
           "item_name": "和光堂 レーベンスミルク はいはい 810g*2缶 【はいはい】 新生児用ミルク",
-          "price": 4683,
+          "price": 4681,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 4683,
+          "total": 4681,
           "count": null,
           "ml": 12462,
           "per100": 37.6,
@@ -1224,22 +1224,6 @@
           "per100_after_points": 37.2,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyno.kqv985b7.g00ugyno.kqv991d5/_RTLink150939?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F4987244600059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10017473%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/059/4987244600059.jpg?_ex=128x128"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "ひとみコンタクト",
-          "item_name": "送料無料 和光堂 レーベンスミルク はいはい810g×4缶（おしりふき景品付き）wakodo レーベンスミルク はいはい 0か月から 新生児期 発育サポート",
-          "price": 9498,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 9498,
-          "count": null,
-          "ml": 24923,
-          "per100": 38.1,
-          "point_rate": 1,
-          "per100_after_points": 37.7,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhitomicontact%2F1703.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/hitomicontact_1703"
         },
         {
           "mall": "Yahoo!",
@@ -1272,6 +1256,22 @@
           "per100_after_points": 37.7,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworld-cl%2F2025546.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/world-cl_2025546"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "プレミアコンタクト",
+          "item_name": "送料無料 和光堂 レーベンスミルク はいはい810g×4缶（おしりふき景品付き）wakodo レーベンスミルク はいはい 0か月から 新生児期 発育サポート",
+          "price": 9498,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 9498,
+          "count": null,
+          "ml": 24923,
+          "per100": 38.1,
+          "point_rate": 1,
+          "per100_after_points": 37.7,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpremiercontact%2F1829.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/premiercontact_1829"
         }
       ],
       "stats": {
@@ -1363,22 +1363,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "NetBabyWorld(ネットベビー)",
-          "item_name": "アイクレオ バランスミルク 小缶 ( 320g×3缶 )/ アイクレオ",
-          "price": 4286,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 4286,
-          "count": null,
-          "ml": 7559,
-          "per100": 56.7,
-          "point_rate": 1,
-          "per100_after_points": 56.1,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F584797.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_584797"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "爽快ドラッグ",
           "item_name": "アイクレオ バランスミルク 小缶 ( 320g×3缶 )/ アイクレオ",
           "price": 4286,
@@ -1392,6 +1376,22 @@
           "per100_after_points": 56.1,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsoukai%2F584797.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/soukai_584797"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "NetBabyWorld(ネットベビー)",
+          "item_name": "アイクレオ バランスミルク 小缶 ( 320g×3缶 )/ アイクレオ",
+          "price": 4286,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 4286,
+          "count": null,
+          "ml": 7559,
+          "per100": 56.7,
+          "point_rate": 1,
+          "per100_after_points": 56.1,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetbaby%2F584797.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/netbaby_584797"
         },
         {
           "mall": "Yahoo!",
@@ -1825,9 +1825,9 @@
         }
       ],
       "stats": {
-        "fetched": 111,
+        "fetched": 109,
         "除外ワード": 1,
-        "条件の言葉なし": 13,
+        "条件の言葉なし": 11,
         "内容量が読めない": 2,
         "安すぎて除外": 0,
         "使えた件数": 50,
@@ -2007,11 +2007,11 @@
         }
       ],
       "stats": {
-        "fetched": 109,
+        "fetched": 112,
         "内容量が読めない": 4,
-        "条件の言葉なし": 43,
+        "条件の言葉なし": 46,
         "安すぎて除外": 0,
-        "使えた件数": 51,
+        "使えた件数": 52,
         "malls": {
           "Amazon": 1,
           "楽天": 9
@@ -2139,8 +2139,8 @@
         }
       ],
       "stats": {
-        "fetched": 47,
-        "条件の言葉なし": 31,
+        "fetched": 51,
+        "条件の言葉なし": 35,
         "安すぎて除外": 0,
         "使えた件数": 7,
         "malls": {
@@ -2321,9 +2321,9 @@
       ],
       "stats": {
         "fetched": 138,
-        "条件の言葉なし": 20,
+        "条件の言葉なし": 19,
         "内容量が読めない": 14,
-        "除外ワード": 10,
+        "除外ワード": 11,
         "安すぎて除外": 1,
         "使えた件数": 33,
         "malls": {
@@ -2342,22 +2342,6 @@
       "g_per_100ml": 14,
       "offers": [
         {
-          "mall": "Amazon",
-          "shop": "Amazon.co.jp",
-          "item_name": "【旧品】明治ステップ らくらくキューブ 560g (28g×20袋)[1歳~3歳頃 フォローアップミルク] (× 5)",
-          "price": 9790,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 9790,
-          "count": null,
-          "ml": 20000,
-          "per100": 48.9,
-          "point_rate": 1,
-          "per100_after_points": 48.5,
-          "url": "https://www.amazon.co.jp/dp/B0GTYJLYMD?tag=milk-tanka-22&linkCode=osi&th=1&psc=1",
-          "image": "https://m.media-amazon.com/images/I/51e4lr0uQxL._SL160_.jpg"
-        },
-        {
           "mall": "楽天",
           "shop": "楽天24 ベビー館",
           "item_name": "明治ステップ らくらくキューブ(28g×60袋入)【明治ステップ】[フォローアップミルク 粉ミルク 1歳 育児 フォロミ]",
@@ -2374,6 +2358,22 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/603/4902705129603.jpg?_ex=128x128"
         },
         {
+          "mall": "Amazon",
+          "shop": "Amazon.co.jp",
+          "item_name": "明治ステップ らくらくキューブ 112g (28g×4袋)[1歳~3歳頃 フォローアップミルク]",
+          "price": 455,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 455,
+          "count": null,
+          "ml": 800,
+          "per100": 56.9,
+          "point_rate": 1,
+          "per100_after_points": 56.3,
+          "url": "https://www.amazon.co.jp/dp/B0GR5K9QYL?tag=milk-tanka-22&linkCode=osi&th=1&psc=1",
+          "image": "https://m.media-amazon.com/images/I/41-cMxXUpvL._SL160_.jpg"
+        },
+        {
           "mall": "Yahoo!",
           "shop": "あずきぱれっと",
           "item_name": "明治ステップ らくらくキューブ 560g (28g×20袋)旧品[1歳~3歳頃 フォローアップミルク]",
@@ -2388,22 +2388,6 @@
           "per100_after_points": 56.9,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fazukipalette%2Fkunwv7ae3vagoocni6ywnakh7i.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/azukipalette_kunwv7ae3vagoocni6ywnakh7i"
-        },
-        {
-          "mall": "Yahoo!",
-          "shop": "Kichibei店",
-          "item_name": "明治ステップ らくらくキューブ 560g (28g×20袋)旧品[1歳~3歳頃 フォローアップミルク]",
-          "price": 2360,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 2360,
-          "count": null,
-          "ml": 4000,
-          "per100": 59.0,
-          "point_rate": 1,
-          "per100_after_points": 58.4,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei-2255%2Fkichibei7b4ea4ac3a.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/kichibei-2255_kichibei7b4ea4ac3a"
         },
         {
           "mall": "Yahoo!",
@@ -2471,47 +2455,63 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "トクなるストア",
+          "shop": "Kichibei店",
           "item_name": "明治ステップ らくらくキューブ 560g (28g×20袋)旧品[1歳~3歳頃 フォローアップミルク]",
-          "price": 2424,
+          "price": 2411,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 2424,
+          "total": 2411,
           "count": null,
           "ml": 4000,
-          "per100": 60.6,
+          "per100": 60.3,
           "point_rate": 1,
-          "per100_after_points": 60.0,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoku00301%2Fwcdr2r3kcpdr4fqi224zvjk25q.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/toku00301_wcdr2r3kcpdr4fqi224zvjk25q"
+          "per100_after_points": 59.7,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei-2255%2Fkichibei7b4ea4ac3a.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/kichibei-2255_kichibei7b4ea4ac3a"
+        },
+        {
+          "mall": "楽天",
+          "shop": "川山商店 楽天市場店",
+          "item_name": "明治ステップ らくらくキューブ 560g (28g×20袋)1歳~3歳頃 フォローアップミルク",
+          "price": 2456,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 2456,
+          "count": null,
+          "ml": 4000,
+          "per100": 61.4,
+          "point_rate": 1,
+          "per100_after_points": 60.8,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00usmto.kqv98228.g00usmto.kqv99a06/_RTLink150939?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkawayamasyouten%2F20261014232129_221%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkawayamasyouten%2Fi%2F10077231%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kawayamasyouten/cabinet/r_2026021558/20261014232129_221_1.jpg?_ex=128x128"
         },
         {
           "mall": "Yahoo!",
-          "shop": "通販できるみんなのお薬(みんなのお薬)",
-          "item_name": "明治ステップ らくらくキューブ 幼児用 粉ミルク 840g (28g×30袋入)  (1個)",
-          "price": 3674,
+          "shop": "HIdaCURT Yahoo!ショッピング店",
+          "item_name": "明治ステップ らくらくキューブ 560g (28g×20袋)旧品[1歳~3歳頃 フォローアップミルク]",
+          "price": 2462,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 3674,
+          "total": 2462,
           "count": null,
-          "ml": 6000,
-          "per100": 61.2,
+          "ml": 4000,
+          "per100": 61.6,
           "point_rate": 1,
-          "per100_after_points": 60.6,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsuhan-okusuri%2F1758980203-1-d.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/tsuhan-okusuri_1758980203-1-d"
+          "per100_after_points": 60.9,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhidacurt%2Fb0cj2vmgqd.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/hidacurt_b0cj2vmgqd"
         }
       ],
       "stats": {
-        "fetched": 221,
+        "fetched": 220,
         "内容量が読めない": 8,
-        "条件の言葉なし": 22,
-        "安すぎて除外": 2,
-        "使えた件数": 103,
+        "条件の言葉なし": 21,
+        "安すぎて除外": 3,
+        "使えた件数": 104,
         "malls": {
+          "楽天": 4,
           "Amazon": 1,
-          "楽天": 3,
-          "Yahoo!": 6
+          "Yahoo!": 5
         }
       }
     },
@@ -2688,7 +2688,7 @@
         "fetched": 218,
         "条件の言葉なし": 5,
         "内容量が読めない": 19,
-        "除外ワード": 4,
+        "除外ワード": 3,
         "安すぎて除外": 1,
         "使えた件数": 131,
         "malls": {
@@ -2820,6 +2820,22 @@
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/easylifeshop/cabinet/onesell053/muc1ea0c0330_0.jpg?_ex=128x128"
         },
         {
+          "mall": "楽天",
+          "shop": "川山商店 楽天市場店",
+          "item_name": "森永 フォローアップミルク チルミル エコらくパック つめかえ用 800g(400g×2袋) 粉末 1歳頃から3歳頃(満9ヶ月頃からでもご使用いただけます) 入れかえタイプの粉ミルク",
+          "price": 2118,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 2118,
+          "count": null,
+          "ml": 5714,
+          "per100": 37.1,
+          "point_rate": 1,
+          "per100_after_points": 36.7,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00usmto.kqv98228.g00usmto.kqv99a06/_RTLink150939?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkawayamasyouten%2F20261014201843_221%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkawayamasyouten%2Fi%2F10076726%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
+          "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kawayamasyouten/cabinet/r_2026010827/20261014201843_221_1.jpg?_ex=128x128"
+        },
+        {
           "mall": "Yahoo!",
           "shop": "ソリッソショップ",
           "item_name": "森永 フォローアップミルク チルミル エコらくパック つめかえ用 800g(400g×2袋) 粉末 [1歳頃から3歳頃(満9ヶ月頃からでもご使用いただけます) 入れ",
@@ -2836,34 +2852,18 @@
           "image": "https://item-shopping.c.yimg.jp/i/g/sorrisoshop_b08ftsh6kp"
         },
         {
-          "mall": "Yahoo!",
-          "shop": "Kichibei店",
-          "item_name": "森永 フォローアップミルク チルミル エコらくパック つめかえ用 800g(400g×2袋) 粉末 [1歳頃から3歳頃(満9ヶ月頃からでもご使用",
-          "price": 2146,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 2146,
-          "count": null,
-          "ml": 5714,
-          "per100": 37.6,
-          "point_rate": 1,
-          "per100_after_points": 37.2,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkichibei-2255%2Fkichibei7dbbaa865a.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/kichibei-2255_kichibei7dbbaa865a"
-        },
-        {
           "mall": "楽天",
           "shop": "hanatomori楽天市場店",
           "item_name": "森永 フォローアップミルク チルミル エコらくパック つめかえ用 800g(400g×2袋) 粉末 1歳頃から3歳頃(満9ヶ月頃からでもご使用いただけます) 入れかえタイプの粉ミルク",
-          "price": 2171,
+          "price": 2144,
           "postage_separate": false,
           "shipping_estimate": 0,
-          "total": 2171,
+          "total": 2144,
           "count": null,
           "ml": 5714,
-          "per100": 38.0,
+          "per100": 37.5,
           "point_rate": 1,
-          "per100_after_points": 37.6,
+          "per100_after_points": 37.1,
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00un4eo.kqv983ae.g00un4eo.kqv99cd6/_RTLink150939?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanatomori%2F20261103134858_161%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanatomori%2Fi%2F10130009%2F&rafcid=wsc_i_is_1887390d-49e9-41c9-ba20-547b227f2509",
           "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanatomori/cabinet/r_2024100811/20261103134858_161_1.jpg?_ex=128x128"
         }
@@ -2871,14 +2871,14 @@
       "stats": {
         "fetched": 220,
         "除外ワード": 20,
-        "内容量が読めない": 21,
-        "条件の言葉なし": 10,
+        "内容量が読めない": 22,
+        "条件の言葉なし": 9,
         "安すぎて除外": 0,
         "使えた件数": 110,
         "malls": {
           "Amazon": 1,
-          "Yahoo!": 7,
-          "楽天": 2
+          "Yahoo!": 6,
+          "楽天": 3
         }
       }
     },
@@ -2941,22 +2941,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "クスリのアオキ2号店ヤフー店",
-          "item_name": "フォローアップミルク 雪印ビーンスターク ビーンスターク つよいこ 800g（粉ミルク・ステップアップミルク・乳幼児用・単品）×4個",
-          "price": 9116,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 9116,
-          "count": null,
-          "ml": 22857,
-          "per100": 39.9,
-          "point_rate": 1,
-          "per100_after_points": 39.5,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000019273.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000019273"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "クスリのアオキ ヤフー店",
           "item_name": "フォローアップミルク 雪印ビーンスターク ビーンスターク つよいこ 800g（粉ミルク・ステップアップミルク・乳幼児用・単品）×4個",
           "price": 9116,
@@ -2970,6 +2954,22 @@
           "per100_after_points": 39.5,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki%2F60000000019273.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki_60000000019273"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "クスリのアオキ2号店ヤフー店",
+          "item_name": "フォローアップミルク 雪印ビーンスターク ビーンスターク つよいこ 800g（粉ミルク・ステップアップミルク・乳幼児用・単品）×4個",
+          "price": 9116,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 9116,
+          "count": null,
+          "ml": 22857,
+          "per100": 39.9,
+          "point_rate": 1,
+          "per100_after_points": 39.5,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkusuriaoki-2%2F60000000019273.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/kusuriaoki-2_60000000019273"
         },
         {
           "mall": "楽天",
@@ -3053,8 +3053,8 @@
         }
       ],
       "stats": {
-        "fetched": 145,
-        "除外ワード": 24,
+        "fetched": 144,
+        "除外ワード": 23,
         "内容量が読めない": 2,
         "安すぎて除外": 0,
         "使えた件数": 59,
@@ -3123,22 +3123,6 @@
         },
         {
           "mall": "Yahoo!",
-          "shop": "エナジードラッグ2号店",
-          "item_name": "グローアップミルク 缶 (820g×2缶セット) 乳由来成分 MFGM配合 粉ミルク 栄養 発育サポート 赤ちゃん 江崎グリコ アイクレオ 送料無料",
-          "price": 4950,
-          "postage_separate": false,
-          "shipping_estimate": 0,
-          "total": 4950,
-          "count": null,
-          "ml": 12059,
-          "per100": 41.0,
-          "point_rate": 1,
-          "per100_after_points": 40.6,
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenergy2%2Fz-4987386092248-ymo-sa.html",
-          "image": "https://item-shopping.c.yimg.jp/i/g/denergy2_z-4987386092248-ymo-sa"
-        },
-        {
-          "mall": "Yahoo!",
           "shop": "エナジードラッグ1号店",
           "item_name": "グローアップミルク 缶 (820g×2缶セット) 乳由来成分 MFGM配合 粉ミルク 栄養 発育サポート 赤ちゃん 江崎グリコ アイクレオ 送料無料",
           "price": 4950,
@@ -3152,6 +3136,22 @@
           "per100_after_points": 40.6,
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenergy%2Fz-4987386092248-ymo-sa.html",
           "image": "https://item-shopping.c.yimg.jp/i/g/denergy_z-4987386092248-ymo-sa"
+        },
+        {
+          "mall": "Yahoo!",
+          "shop": "エナジードラッグ2号店",
+          "item_name": "グローアップミルク 缶 (820g×2缶セット) 乳由来成分 MFGM配合 粉ミルク 栄養 発育サポート 赤ちゃん 江崎グリコ アイクレオ 送料無料",
+          "price": 4950,
+          "postage_separate": false,
+          "shipping_estimate": 0,
+          "total": 4950,
+          "count": null,
+          "ml": 12059,
+          "per100": 41.0,
+          "point_rate": 1,
+          "per100_after_points": 40.6,
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3784952&pid=892737497&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdenergy2%2Fz-4987386092248-ymo-sa.html",
+          "image": "https://item-shopping.c.yimg.jp/i/g/denergy2_z-4987386092248-ymo-sa"
         },
         {
           "mall": "楽天",
@@ -3235,12 +3235,12 @@
         }
       ],
       "stats": {
-        "fetched": 214,
-        "除外ワード": 37,
+        "fetched": 215,
+        "除外ワード": 38,
         "内容量が読めない": 6,
-        "条件の言葉なし": 15,
+        "条件の言葉なし": 16,
         "安すぎて除外": 0,
-        "使えた件数": 114,
+        "使えた件数": 112,
         "malls": {
           "楽天": 4,
           "Amazon": 2,
@@ -3417,11 +3417,11 @@
         }
       ],
       "stats": {
-        "fetched": 176,
+        "fetched": 177,
         "内容量が読めない": 5,
         "条件の言葉なし": 103,
         "安すぎて除外": 0,
-        "使えた件数": 40,
+        "使えた件数": 41,
         "malls": {
           "Amazon": 1,
           "楽天": 8,
